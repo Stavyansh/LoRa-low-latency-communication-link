@@ -64,6 +64,15 @@ Wiring (the same on master and slave):
 
 SPI1 runs at 1.125 Mbit/s (72 MHz / 64).
 
+### Custom PCBs
+
+The firmware runs on Blue Pills wired to RA-02 modules. Two of my PCBs put this kind of link on a single board. Their schematics, layouts and notes are in [PCB-Design](https://github.com/Stavyansh/PCB-Design).
+
+| Raven: Blue Pill LoRa carrier | Vayu V1.0: LoRa + STM32F103 dev board |
+|---|---|
+| <img src="docs/img/raven.jpg" width="320"/> | <img src="docs/img/vayu.jpg" width="320"/> |
+| Blue Pill socket + RA-02 (SX1278, 433 MHz) on SPI, with inline CAN passthrough and an eFuse-protected 5 V input. Same radio module as this firmware, also on SPI1. [Board page](https://github.com/Stavyansh/PCB-Design/tree/master/lora-telemetry-board) | STM32F103 and RFM95W on one 4-layer board, with an SMA antenna connector, USB-C, CAN and a separate LoRa supply rail. Fabricated and partly assembled. It uses an 868 MHz RFM95W, so this 433 MHz firmware has not been ported to it yet. [Board page](https://github.com/Stavyansh/PCB-Design/tree/master/stm32-lora-devboard) |
+
 ## Radio settings (v2)
 
 | Parameter | Value |
