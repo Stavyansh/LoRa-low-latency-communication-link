@@ -14,3 +14,6 @@ Release/
 # IDE workspace state
 .metadata/
 *.bak
+
+# make / CI build output
+build/
